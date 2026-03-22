@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>"Qualidade não é só processo, é cultura"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <header class="container">
+        <h1 style="color: white; text-align: center;">Cristian Oliveira</h1>
+    </header>
+    <nav class="container menu">
+        <ul>
+            <li><a href="index.html">Sobre Mim</a></li>
+            <li><a href="formacao.html">Formação</a></li>
+            <li><a href="portifolio.html">Portfólio</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+    <div class="container wrapper">
+        <aside class="imagem-perfil">
+            <img src="imagens/imagem-perfil.jpeg">
+            <div class="infos">
+                <p><strong>Religião:</strong> Cristão</p>
+                <p><strong>Lv:</strong> 26</p>
+                <p><strong>Profissão:</strong> Engenheiro de QA</p>
+                <p><strong>Tecnologias:</strong> Cypress | API Testing | Postman | JavaScript | SQL | Git | Jenkins | CI/CD | Docker | Shift-Left | Agile | Selenium | Java</p>
+            </div>
+        </aside>
+
+        <section class="principal">
+            <h3> Se interessou pelo meu trabalho? Preencha o formulário abaixo e entrarei em contato!</h3>
+            <form id="formContato">
+                <label for="nome">Nome:</label> <br>
+                <input type="text" id="nome" name="nome">
+                <br>
+                <br>
+
+                <label for="email">E-mail:</label> <br>
+                <input type="text" id="email" name="email">
+                <br>
+                <br>
+
+                <label for="mensagem">Mensagem:</label> <br>
+                <textarea id="mensagem" name="mensagem"></textarea>
+                <br>
+                <br>
+
+                <button type="button" onclick="enviarDados()">Enviar</button>
+            </form>
+        </section>
+    </div>
+        <footer >
+            <div>
+                <p><strong>Me acompanhe pelas redes:</strong></p>
+            </div>
+            <div class="card" style="justify-content: center; gap: 10px;">
+                <p><a href="https://www.linkedin.com/in/cristian-vitor/?locale=pt_BR" target="_blank">LinkedIn</a></p>
+                <p><a href="https://github.com/CrisV22" target="_blank">GitHub</a></p>
+                <p><a href="https://www.youtube.com/@CristianVitor-jx9sp" target="_blank">YouTube</a></p>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function enviarDados() {
+            const nome = document.getElementById("nome").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const mensagem = document.getElementById("mensagem").value.trim();
+
+            const emailValido = /^(?!.*\.\.)(?!.*\s)[A-Za-z0-9.!#$%&'*+/=?^_{|}~-]{1,64}@[A-Za-z0-9-]+(\.[A-Za-z0-9-]+)+$/;
+
+            if (!nome || !email || !mensagem) {
+                alert("Por favor, preencha todos os campos.");
+                return;
+            }
+
+            if (!emailValido.test(email)) {
+                alert("E-mail inválido.");
+                return;
+            }
+
+            alert("Mensagem enviada com sucesso!");
+            document.getElementById("formContato").reset();
+        }
+    </script>
+</body>
+
+</html>

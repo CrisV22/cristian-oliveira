@@ -1,0 +1,162 @@
+.container {
+  display: grid;
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: 250px 1fr;
+  gap: 20px;
+  padding-left: 10px;
+}
+
+header {
+  grid-column-start: 1;
+  grid-column-end: 12;
+  background-color: #506e6a;
+}
+
+.menu {
+  grid-column-start: 6;
+  grid-column-end: 12;
+  justify-content: center;
+  /*centraliza o menu*/
+  gap: 20px;
+}
+
+.imagem-perfil img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #506e6a;
+  text-align: center;
+}
+
+.infos {
+  font-size: 20px;
+  grid-column-start: 1;
+  grid-column-end: 2;
+}
+
+#sobre-texto {
+  font-size: 18px;
+  text-align: justify;
+}
+
+.imagem-perfil {
+  /* grid-column-start: 1;
+  grid-column-end: 3; */
+  grid-column: 1;
+}
+
+.principal {
+  /* grid-column-start: 4;
+  grid-column-end: 12; */
+  grid-column: 2;
+  padding-left: 15px;
+  padding-right: 15px;
+  text-align: justify;
+}
+
+footer {
+  grid-column-start: 1;
+  grid-column-end: 12;
+  background-color: #506e6a;
+  color: white;
+  text-align: center;
+}
+
+footer a:hover {
+  color: white;
+  border: solid white 1px;
+}
+
+footer a {
+  color: white;
+}
+
+.card {
+  display: flex;
+  flex-flow: row wrap;
+}
+
+.card img {
+  padding-right: 10px;
+  padding-bottom: 10px;
+}
+
+ul {
+  list-style-type: none;
+  color: #506e6a;
+  padding: 10px;
+}
+
+a,
+a:link {
+  text-decoration: none;
+  padding: 8px 16px;
+  border: solid #506e6a 1px;
+}
+
+li {
+  float: left;
+  padding: 10px;
+}
+
+a:hover {
+  background-color: #506e6a;
+  color: white;
+}
+
+.img {
+  border: 1px solid #ccc;
+  border-radius: 1rem;
+  padding: 0.8rem;
+  margin-bottom: 0.8rem;
+}
+
+.img img {
+  width: 125px;
+  height: 115px;
+}
+
+@media all and (min-width: 35rem) {
+  body {
+    margin: 0 auto;
+  }
+
+  .img {
+    max-width: 28rem;
+    margin: 1rem;
+    text-align: center;
+  }
+}
+
+/* media query para dispositivos móveis */
+@media only screen and (max-width: 767px) {
+  .wrapper {
+    grid-column-start: 1;
+    grid-column-end: 1;
+  }
+
+  .imagem-perfil {
+    grid-column-start: 1;
+    grid-column-end: 1;
+  }
+
+  .principal {
+    grid-column-start: 1;
+    grid-column-end: 1;
+  }
+
+  .menu {
+    grid-column-start: 1;
+    grid-column-end: 1;
+  }
+}
+
+.idiomas-img {
+  width: 60px;
+  height: 40px;
+  margin-right: 10px;
+}
